@@ -1,8 +1,10 @@
 # Windows Development
 
+This page contains instructions for setting up the Penn Clubs development environment for Windows. For best results, ensure that you are using Windows 10.
+
 ## Installation
 
-First, follow the instructions on the [README](https://github.com/pennlabs/penn-clubs/blob/master/README.md#installation).
+First, follow the instructions on the [README](https://github.com/pennlabs/penn-clubs/blob/master/README.md#installation). Read the instructions below and the troubleshooting section before starting that guide.
 
 This repository contains several symlinks.
 If you are using Windows, you will need to perform additional steps to ensure they are properly reproduced in your development environment. No action is necessary for MacOS and Linux.
