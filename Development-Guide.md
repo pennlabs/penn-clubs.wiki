@@ -20,7 +20,7 @@ If you are using Windows, you will need to perform additional steps to ensure th
 
 ## Installation: Mac
 
-First, follow the instructions on the [README](https://github.com/pennlabs/penn-clubs/blob/master/README.md#installation). Read __the instructions below and the troubleshooting section before starting that guide.
+First, follow the instructions on the [README](https://github.com/pennlabs/penn-clubs/blob/master/README.md#installation). Read the instructions below and the troubleshooting section before starting that guide.
 
 1. Don't worry if you get the error `ERROR: Couldn't install package: mysqlclient`. Just continue on, it doesn't hurt or break anything.
 2. If you're getting errors when first installing, try this order:
